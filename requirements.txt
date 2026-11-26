@@ -1,0 +1,17 @@
+streamlit
+
+groq
+
+python-dotenv
+
+pillow>=10.1
+
+#1.uploaded image
+
+#2.conversion
+#3.server of groq-qwen-model input text and image but cant give image, model used.understand image.
+#4.prompt passed 
+#5.return in json format confidence -how certain about position
+#6.pillow
+#7.streamlit when run it will come.
+#best-stable diffusion model
